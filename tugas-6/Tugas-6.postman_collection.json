@@ -1,0 +1,60 @@
+{
+	"info": {
+		"_postman_id": "d22e7118-935d-4e43-b476-b90c045e4ff1",
+		"name": "Tugas-6",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49946191",
+		"_collection_link": "https://lennyevalinapasaribu16-2912328.postman.co/workspace/Lenny-Pasaribu16's-Workspace~8afdac5f-8634-4f7a-8a3b-53fcbd4a31e5/collection/49946191-d22e7118-935d-4e43-b476-b90c045e4ff1?action=share&source=collection_link&creator=49946191"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Lenny Pasaribu\",\r\n  \"email\": \"lenny@example.com\",\r\n  \"age\": 22\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/users",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"users"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/api/users",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"users"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

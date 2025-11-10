@@ -1,0 +1,110 @@
+/* src/styles.css */
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f8f9fb;
+  color: #333;
+}
+
+nav {
+  background: linear-gradient(135deg, #4a90e2, #0072ff);
+  color: white;
+  padding: 14px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+nav h1 {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: 500;
+  transition: opacity 0.3s;
+}
+
+nav a:hover {
+  opacity: 0.8;
+}
+
+.container {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.container h2 {
+  font-size: 28px;
+  color: #0072ff;
+}
+
+.container p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #555;
+  margin-top: 10px;
+}
+
+/* Login Page */
+.login-box {
+  background: white;
+  padding: 40px;
+  max-width: 380px;
+  margin: 100px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  color: #0072ff;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.login-box input:focus {
+  border-color: #0072ff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 114, 255, 0.3);
+}
+
+.login-box button {
+  background: linear-gradient(135deg, #4a90e2, #0072ff);
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-box button:hover {
+  background: linear-gradient(135deg, #0072ff, #4a90e2);
+}
+
+footer {
+  text-align: center;
+  padding: 20px 0;
+  background: #f0f3f8;
+  color: #666;
+  margin-top: 40px;
+  font-size: 14px;
+}
